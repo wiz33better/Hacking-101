@@ -362,3 +362,6 @@ chmod o=r file.txt
 chmod u+r,g=x,o=rw file.txt
 ```
 
+#### Changing permissions with decimal notation
+
+<table data-search="false"><thead><tr><th>Binary</th><th>Octal</th><th>Permissions</th></tr></thead><tbody><tr><td>000</td><td>0</td><td>---</td></tr><tr><td>001</td><td>1</td><td>--x</td></tr><tr><td>010</td><td>2</td><td>-w-</td></tr><tr><td>011</td><td>3</td><td>-wx</td></tr><tr><td>100</td><td>4</td><td>r--</td></tr><tr><td>101</td><td>5</td><td>r-x</td></tr><tr><td>110</td><td>6</td><td>rw-</td></tr><tr><td>111</td><td>7</td><td>rwx</td></tr></tbody></table>
